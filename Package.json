@@ -1,8 +1,7 @@
-
 {
   "name": "wifi-booster-backend",
   "version": "1.0.0",
-  "description": "WiFi Booster backend API",
+  "description": "WiFi Booster backend",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
@@ -17,3 +16,4 @@
     "express-rate-limit": "^8.0.1"
   }
 }
+
